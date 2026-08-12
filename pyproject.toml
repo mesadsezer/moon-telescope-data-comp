@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moon-dem-comparison"
+version = "0.1.0"
+description = "Windowed comparison of lunar global and NAC DEMs"
+requires-python = ">=3.11"
+dependencies = ["rasterio>=1.4", "numpy>=2.0", "matplotlib>=3.9", "tqdm>=4.66"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
